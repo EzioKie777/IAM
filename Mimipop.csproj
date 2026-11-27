@@ -8,7 +8,4 @@
   <ItemGroup>
     <PackageReference Include="MongoDB.Driver" Version="3.13.0" />
   </ItemGroup>
-  <ItemGroup>
-    <Content Include="index.html" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
-  </ItemGroup>
 </Project>
